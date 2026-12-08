@@ -899,6 +899,14 @@
         "2.7.18.18": {
             "hash": "I2a4IE0luIcGUoJDFeHJ/pu1MEShPuPtUiC8ImqKJVU=",
             "url": "https://github.com/ActiveState/cpython/archive/refs/tags/2.7.18.18.tar.gz"
+        },
+        "3.15.3": {
+            "hash": "wv+IRwSghLjJ73tj9KsvHFM5AfrTa+Us+saDW+jmuvY=",
+            "url": "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+        },
+        "3.14.11": {
+            "hash": "9e8PLu4yksH0vAgxj1Ml+h+7BQ0fEYLsRPJhSSKBocQ=",
+            "url": "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
         }
     },
     "latest": {
@@ -914,7 +922,7 @@
         "3.3": "3.3.7",
         "2.7": "2.7.18.18",
         "3.13": "3.13.18",
-        "3.14": "3.14.10",
-        "3.15": "3.15.2"
+        "3.14": "3.14.11",
+        "3.15": "3.15.3"
     }
 }
