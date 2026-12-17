@@ -323,6 +323,14 @@
               condition = version: versionInBetween version "3.15" "3.14.5";
               override = filterOutPatch "hacl-static-ldeps-for-static-modules.patch";
             }
+            {
+              # CPython 3.14.11 and 3.15.3 honor umask/default ACLs when installing
+              # venv activation scripts (gh-127172, c343f25d0b/ffa28294d8), so
+              # nixpkgs' patch adding an explicit chmod no longer applies.
+              condition =
+                version: versionInBetween version "3.15" "3.14.11" || versionInBetween version "3.16" "3.15.3";
+              override = filterOutPatch "virtualenv-permissions.patch";
+            }
           ];
           callPackage = pkgs.newScope {
             inherit python;
